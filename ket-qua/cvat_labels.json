@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Car",
+    "type": "cuboid",
+    "color": "#ff1744",
+    "attributes": []
+  },
+  {
+    "name": "Truck",
+    "type": "cuboid",
+    "color": "#ff9100",
+    "attributes": []
+  },
+  {
+    "name": "Bus",
+    "type": "cuboid",
+    "color": "#ffea00",
+    "attributes": []
+  },
+  {
+    "name": "Pedestrian",
+    "type": "cuboid",
+    "color": "#2979ff",
+    "attributes": []
+  },
+  {
+    "name": "Cyclist",
+    "type": "cuboid",
+    "color": "#00e676",
+    "attributes": []
+  }
+]

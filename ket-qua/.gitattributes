@@ -1,0 +1,2 @@
+# Giữ nguyên byte của snapshot đã xuất từ CVAT để mã sha256 khóa trong decision.md khớp với bản trên fork
+snapshots/*.csv -text

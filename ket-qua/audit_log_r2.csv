@@ -1,0 +1,18 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f44,31943,Car,TB,TA,3,E3,chinh,co,PL,"h lệch 15% (1.31 -> 1.54 m); nguồn: so K1->K2; lịch ghi TC, thực tế TA kiểm",co
+2,L1,s01f44,31950,Car,TB,TA,3,E3,chinh,co,PL,"h lệch 7% (1.47 -> 1.57 m); nguồn: so K1->K2; lịch ghi TC, thực tế TA kiểm",co
+2,L1,s02f10,31973,Car,TB,TA,3,E3,chinh,co,PL,"h lệch 15% (1.35 -> 1.58 m); nguồn: so K1->K2; lịch ghi TC, thực tế TA kiểm",co
+2,L2,s01f58,32014,Car,TC,TA,3,E3,chinh,co,PL,"h lệch 18% (1.00 -> 1.22 m); nguồn: so K1->K2; lịch ghi TD, thực tế TA kiểm",co
+2,L2,s03f04,32052,Car,TC,TA,3,E3,chinh,co,T,"w lệch 14% (2.34 -> 2.05 m); nguồn: so K1->K2; lịch ghi TD, thực tế TA kiểm",co
+2,L2,s03f04,32054,Car,TC,TA,3,E3,chinh,co,T,"w lệch 24% (2.06 -> 1.66 m); nguồn: so K1->K2; lịch ghi TD, thực tế TA kiểm",khong
+2,L2,s03f04,32056,Car,TC,TA,3,E3,chinh,co,T,"l lệch 10% (3.30 -> 3.67 m); nguồn: so K1->K2; lịch ghi TD, thực tế TA kiểm",co
+2,L2,s05f01,32090,Car,TC,TA,3,E3,chinh,co,PL,"h lệch 15% (1.14 -> 1.35 m); nguồn: so K1->K2; lịch ghi TD, thực tế TA kiểm",co
+2,L3,s03f18,32121,Car,TD,TA,3,E3,chinh,co,PL,"w lệch 6% (1.61 -> 1.72 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s03f18,32126,Cyclist,TD,TA,3,E3,chinh,co,PL,"l lệch 24% (1.43 -> 1.87 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s03f18,32130,Pedestrian,TD,TA,3,E3,chinh,co,PL,"l lệch 14% (1.00 -> 0.88 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s03f45,32137,Car,TD,TA,3,E3,chinh,co,PL,"h lệch 15% (1.57 -> 1.86 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s04f28,32156,Pedestrian,TD,TA,3,E6,chinh,co,PL,"TA xóa hộp; nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",khong
+2,L3,s05f09,32174,Car,TD,TA,3,E3,chinh,co,PL,"l lệch 15% (2.86 -> 3.38 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s05f09,32176,Truck,TD,TA,3,E3,chinh,co,T,"l lệch 32% (5.90 -> 4.48 m); nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",co
+2,L3,s05f09,32176,Truck,TD,TA,3,E7,chinh,co,T,"tâm dời 0.71 m; nguồn: so K1->K2; lịch ghi TE, thực tế TA kiểm",khong
+2,L4,s05f37,32258,Car,TE,TA,3,E3,chinh,co,T,"l lệch 44% (8.01 -> 5.56 m); nguồn: so K1->K2; lịch ghi TB, thực tế TA kiểm",co

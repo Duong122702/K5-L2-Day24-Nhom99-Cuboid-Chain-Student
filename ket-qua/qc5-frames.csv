@@ -1,0 +1,9 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s02f10,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L1,s03f32,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L2,s01f58,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L2,s02f28,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L3,s02f01,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L3,s04f28,s04f28-F1,xac_minh,Cyclist,11.6,E5,nang,[R-99-01],"cụm 347 điểm tại (-3,5; 11,0), dài 1,9 m, cao 1,4 m, không có hộp; TA xác nhận là vật thật",TA,,đúng chỗ hộp Pedestrian #32156 bị xóa ở lượt K2 vòng 2; lớp suy theo kích thước cụm
+L4,s03f54,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"
+L4,s05f37,,khong_phat_hien,,,,,,,TA,,"TA quét trong 30 m trên CVAT, xem các cụm điểm chưa có hộp do qc5_trang.py đánh dấu: chủ yếu là tường, cây; không thấy vật thiếu hộp"

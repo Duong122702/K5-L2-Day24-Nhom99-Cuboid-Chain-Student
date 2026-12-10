@@ -1,0 +1,29 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s04f41,,Cyclist,TB,TC,2,E5,nang,co,T,"TC vẽ thêm (id 433 ở bản sau), cách xe 16 m; nguồn: so T->K1"
+1,L1,s01f44,,Car,TB,TD,3,E5,chinh,co,T,"TD vẽ thêm (id 434 ở bản sau), cách xe 35 m; nguồn: so K1->K2"
+1,L2,s05f01,258,Car,TC,TE,3,E1,chinh,co,K1,hướng lệch 57°; K2 trả về như bản T; nguồn: so K1->K2
+1,L3,s05f09,10462,Car,TD,TE,2,E1,chinh,co,PL,hướng lệch 33°; nguồn: so T->K1
+1,L3,s05f09,10468,Car,TD,TE,2,E1,chinh,co,PL,hướng lệch 34°; nguồn: so T->K1
+1,L3,s01f20,10393,Car,TD,TB,3,E7,chinh,co,K1,tâm dời 0.50 m; K2 trả về như bản T; nguồn: so K1->K2
+1,L3,s02f01,10405,Car,TD,TB,3,E1,chinh,co,K1,hướng lệch 45°; K2 trả về như bản T; nguồn: so K1->K2
+1,L3,s03f18,10410,Car,TD,TB,3,E2,chinh,co,K1,đáy dời 0.35 m; K2 trả về như bản T; nguồn: so K1->K2
+1,L4,s01f01,3652,Car,TE,TB,2,E2,chinh,co,PL,đáy dời 0.30 m; nguồn: so T->K1
+1,L4,s01f01,3652,Car,TE,TB,2,E3,chinh,co,PL,h lệch 16% (1.62 -> 1.92 m); nguồn: so T->K1
+1,L4,s02f54,3669,Car,TE,TB,2,E2,chinh,co,PL,đáy dời 0.30 m; nguồn: so T->K1
+1,L4,s02f54,3669,Car,TE,TB,2,E3,chinh,co,PL,h lệch 16% (1.60 -> 1.90 m); nguồn: so T->K1
+1,L4,s04f06,3742,Car,TE,TB,2,E2,chinh,co,PL,đáy dời 0.35 m; nguồn: so T->K1
+1,L4,s04f06,3742,Car,TE,TB,2,E3,chinh,co,PL,h lệch 19% (1.49 -> 1.84 m); nguồn: so T->K1
+1,L4,s04f06,3747,Car,TE,TB,2,E2,chinh,co,PL,đáy dời 0.35 m; nguồn: so T->K1
+1,L4,s04f06,3747,Car,TE,TB,2,E3,chinh,co,PL,h lệch 17% (1.70 -> 2.05 m); nguồn: so T->K1
+1,L4,s04f53,3762,Car,TE,TB,2,E2,chinh,co,PL,đáy dời 0.60 m; nguồn: so T->K1
+1,L4,s04f53,3762,Car,TE,TB,2,E3,chinh,co,PL,h lệch 31% (1.32 -> 1.92 m); nguồn: so T->K1
+1,L4,s03f54,3708,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s04f06,3735,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s04f06,3736,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s04f06,3737,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s04f06,3747,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s04f53,3762,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s05f37,3776,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s05f37,3777,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s05f37,3779,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2
+1,L4,s05f37,3781,Car,TE,TC,3,E8,nhe,co,PL,occluded 0 -> 1; nguồn: so K1->K2

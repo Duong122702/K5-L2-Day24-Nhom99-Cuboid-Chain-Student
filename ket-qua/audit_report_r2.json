@@ -1,0 +1,56 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "TC",
+      "ma_loi": "E3",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "TD",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TD",
+      "ma_loi": "E7",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TE",
+      "ma_loi": "E3",
+      "so_loi": 1
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "TB",
+      "ma_loi": "E3",
+      "so_loi": 6
+    },
+    {
+      "k1": "TB",
+      "ma_loi": "E6",
+      "so_loi": 1
+    },
+    {
+      "k1": "TB",
+      "ma_loi": "E7",
+      "so_loi": 1
+    },
+    {
+      "k1": "TC",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "TD",
+      "ma_loi": "E3",
+      "so_loi": 3
+    },
+    {
+      "k1": "TE",
+      "ma_loi": "E3",
+      "so_loi": 5
+    }
+  ]
+}
